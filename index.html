@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Iqbal</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo"></div>
+        <h1 class="Welcome">Iqbal's Portfolio</h1>
+        <nav>
+            <ul class="navbar">
+                <li class="navbar-item"><a href="#home">Home</a></li>
+                <li class="navbar-item"><a href="#profile">Profile</a></li>
+                <li class="navbar-item"><a href="#portfolio">Portfolio</a></li>
+                <li class="navbar-item"><a href="#message-us">Message Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+
+
+    <main>
+        <section id="home" class="min-h-[100vh] flex flex-col justify-center items-center gap-[20px]">
+            <h2 class="text-[36px] font-bold">Home</h2>
+            <p class="text-[18px]">Hello <span id="username"></span>! Welcome to my portfolio website. Here you can find information about me and my work.</p>
+        </section>
+
+        <hr>
+
+        <section id="profile" class="min-h-[150vh] flex flex-col justify-center items-center gap-[20px]">
+            <h2 class="text-[36px] font-bold">Profile</h2>
+        <div class="isiprofil">
+            <div class="foto">
+                
+            </div>
+
+            <div class="isian">
+                <p>My name is Iqbal Muzakkiy. I am a web developer with a passion for creating beautiful and functional websites.</p>
+            </div>
+        </div>
+        <div class="isiprofil">
+            <div class="isian">
+                <p>I study at Padang State University in Faculty of Engineering at Informatic Program Study</p>
+            </div>
+
+            <div class="foto-kampus">
+                
+            </div>
+
+        </div>
+        </section>
+
+        <hr>
+        
+
+        <section id="portfolio" class="min-h-[70vh] flex flex-col justify-center items-center gap-[20px]">
+            <h2 class="text-[36px] font-bold">Portfolio</h2>
+            <p class="text-[18px]">This is showcases of my project and work</p>
+            <div class="portfolio-items">
+                <div>
+                    <img src="css/pic/coderself.PNG" alt="Portofolio Image" class="w-[500px]  rounded-lg shadow-lg">
+                </div>
+                <div>
+                    <img src="css/pic/coderself2.PNG" alt="Portofolio Image2" class="w-[500px]  rounded-lg shadow-lg">
+                </div>    
+            </div>
+        </section>
+        
+        <hr>
+
+        <section id="message-us" class="min-h-[100vh] flex flex-col justify-center items-center gap-[20px]">
+            <div  class="flex flex-col md:flex-row items-center gap-[300px]">
+                <div>
+                    <h2 class="text-[36px] font-bold">Message Us</h2>
+                    <p class="text-[18px]">Feel free to send me a message!</p>
+                    <form>
+                        <div class="mb-[10px]">
+                            <label for="name" class="block mb-[5px]">Name:</label>
+                            <input type="text" id="name" name="name" class="border p-[8px] rounded w-[300px]" required>
+                        </div>
+                        <div class="mb-[10px]">
+                            <label for="email" class="block mb-[5px]">Email:</label>
+                            <input type="email" id="email" name="email" class="border p-[8px] rounded w-[300px]" required>
+                        </div>
+                        <div class="mb-[10px]">
+                            <label for="message" class="block mb-[5px]">Message:</label>
+                            <textarea id="message" name="message" class="border p-[8px] rounded w-[300px] h-[100px]"
+                                required></textarea>
+                        </div>
+                        <button type="button" onclick="validateForm()"
+                            class="bg-blue-500 text-white p-[10px] rounded hover:bg-blue-600">Send</button>
+                    </form>
+                </div>
+                
+                <div class="w-[300px] p-[20px] border border-gray-300 rounded shadow">
+                    <h3 class="text-[24px] font-semibold mb-[10px]">Preview Message</h3>
+                    <p><strong>Name:</strong> <span class="text-gray-500">Your Name</span></p>
+                    <p><strong>Email:</strong> <span class="text-gray-500">Your Email</span></p>
+                    <p><strong>Message:</strong></p>
+                    <p class="text-gray-500">Your Message will appear here...</p>
+                </div>
+            </div>
+            
+        </section>
+    </main>
+
+    <footer>
+        <p class="text-center p-[20px] bg-gray-800 text-white">© 2024 Iqbal Muzakkiy. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

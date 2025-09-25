@@ -1,0 +1,104 @@
+.logo {
+    width: 50px;
+    height: 50px;
+    background-color: #333;
+    border-radius: 50%;
+    background-image: url('pic/fotoku.jpeg');
+    background-size: cover;
+    background-position: bottom;
+}
+
+.main-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px;
+    background-color: #ffea00;
+}
+
+.header-line {
+    border: none;
+    height: 2px;
+    background-color: #000000;
+    margin: 0;
+    position: sticky;
+}
+.navbar {
+    display: flex;
+    gap: 16px;
+    list-style: none;
+    height: 100%;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 20px;
+    padding: 0;
+    font-size: 18px;
+}
+
+.navbar-item {
+    text-decoration: none;
+    color: #000000;
+    padding: 8px;
+    border: 1px solid #000000;
+    border-radius: 8px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar-item:hover {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.Welcome {
+    font-size: 24px;
+    font-weight: 700;
+    justify-content: center;
+    color: #000000;
+    margin: 0 20px;
+}
+
+.Welcome :hover {
+    color: #ffffff;
+}
+
+.isiprofil {
+    color: rgb(0, 0, 0);
+    margin-top: 12px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+    text-align: center;
+    background-color: rgba(231, 231, 231, 0.877);
+    padding: 48px 96px;
+    border-radius: 32px;
+}
+
+.foto {
+    width: 200px;
+    height: 200px;
+    background-color: #333;
+    background-image: url('pic/fotoku.jpeg');
+    background-size: cover;
+    background-position: bottom;
+}
+
+.isian {
+    width: 400px;
+    font-size: 18px;
+    text-align: left;
+}
+
+.foto-kampus {
+    width: 200px;
+    height: 200px;
+    background-color: #333;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwRwxg8dgC49xPpQIuaEMTN7FChlpxi-hUsA&s');
+    background-size: cover;
+    background-position: bottom;
+}
+
+.portfolio-items {
+    display: flex;
+    gap: 40px;
+}
